@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+flutter.log
+analyze_output.txt
+
+# DBs & Secrets
+*.db
+.env
+
+# Editor
+.vscode/
+.idea/
+
+# Temp
+shap/
+uploads/

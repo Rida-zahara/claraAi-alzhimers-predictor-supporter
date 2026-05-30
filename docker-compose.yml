@@ -1,0 +1,21 @@
+version: '3.9'
+
+services:
+  clara-backend:
+    build:
+      context: ./clara-backend
+      dockerfile: Dockerfile
+    container_name: clara-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./clara-backend/models:/app/models:ro
+      - ./clara-backend/uploads:/app/uploads
+    environment:
+      - DEBUG=false
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

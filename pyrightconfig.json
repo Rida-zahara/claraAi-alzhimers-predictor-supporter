@@ -1,0 +1,10 @@
+{
+    "venvPath": "/Users/rida/Documents/clara-ai-final/clara-backend",
+    "venv": "venv",
+    "include": [
+        "/Users/rida/Documents/clara-ai-final/clara-backend"
+    ],
+    "extraPaths": [
+        "/Users/rida/Documents/clara-ai-final/clara-backend/app"
+    ]
+}
